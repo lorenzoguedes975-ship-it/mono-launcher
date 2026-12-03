@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mono Launcher</string>
+    <string name="accessibility_label">Bloqueio de tela do Mono</string>
+    <string name="accessibility_description">Permite que o Mono Launcher bloqueie a tela com o toque duplo no papel de parede. Nenhum conteúdo é lido ou coletado.</string>
+</resources>
