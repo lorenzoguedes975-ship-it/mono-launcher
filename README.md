@@ -33,21 +33,24 @@ Pelo terminal:
 
 ```bash
 export ANDROID_HOME="$HOME/Android/Sdk"
-./gradlew assembleDebug
+./gradlew assembleDebug      # APK de teste (~9,9 MB)
+./gradlew assembleRelease    # APK leve, comprimido (~1,2 MB)
 ```
 
 O APK sai em:
 
 ```
 app/build/outputs/apk/debug/app-debug.apk
+app/build/outputs/apk/release/app-release.apk
 ```
 
 ## Como baixar o APK pronto
 
-1. Abra a aba **Actions** do repositório.
-2. Entre no workflow **build** mais recente.
-3. Baixe o artifact **mono-launcher-debug** e extraia o `app-debug.apk`.
-4. Em tags `v*`, o APK também é publicado automaticamente em **Releases**.
+1. Abra a aba **Releases** do repositório.
+2. Baixe `app-release.apk` (versão leve, ~1,2 MB) — ou `app-debug.apk` (~9,9 MB) se quiser a de teste.
+3. Autorize a instalação de fontes desconhecidas quando o Android pedir.
+
+> O APK é assinado com a chave de debug (uso pessoal). Ele instala normalmente, mas não é aceito na Play Store.
 
 ## Como definir como tela inicial
 
